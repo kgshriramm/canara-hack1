@@ -1,0 +1,10 @@
+# Python
+backend/.venv/
+__pycache__/
+*.pyc
+
+# Node
+mobile/node_modules/
+
+# Local env
+backend/.env

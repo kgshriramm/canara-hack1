@@ -1,0 +1,17 @@
+{
+  "expo": {
+    "name": "UPI Scam Guard",
+    "slug": "upi-scam-guard",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "platforms": ["android", "ios", "web"],
+    "plugins": [
+      [
+        "expo-camera",
+        {
+          "cameraPermission": "Allow UPI Scam Guard to use your camera for QR payment scanning"
+        }
+      ]
+    ]
+  }
+}

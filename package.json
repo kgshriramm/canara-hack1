@@ -1,0 +1,6 @@
+{
+  "dependencies": {
+    "react-native": "^0.80.3",
+    "uvicorn": "^0.0.1-security"
+  }
+}
